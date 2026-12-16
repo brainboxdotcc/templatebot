@@ -30,7 +30,7 @@ else()
 	find_package(OpenSSL REQUIRED)
 endif()
 
-if(NOT CMAKE_SYSTEM_NAME STREQUAL Windows)
+if(NOT CMAKE_SYSTEM_NAME STREQUAL Windows AND NOT CMAKE_SYSTEM_NAME STREQUAL "Haiku")
 	set(DL_LIBRARY dl)
 endif()
 

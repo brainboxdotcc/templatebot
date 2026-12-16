@@ -13,6 +13,10 @@ If DPP is installed in a different location you can specify the root directory t
 
     cmake .. -DDPP_ROOT_DIR=<your-path>
 
+If you're using **Haiku** you can specificy the root directory to be the non-packaged directory. (This assumes you installed D++ manually without the use of HPKGs)
+
+    cmake .. -DDPP_ROOT_DIR="$(finddir B_SYSTEM_NONPACKAGED_DIRECTORY)"
+
 ## Running the template bot
 
 Create a config.json in the directory above the build directory:
